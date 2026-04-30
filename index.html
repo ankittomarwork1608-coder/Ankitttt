@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MediLux — Premium Hospital Booking</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <input type="checkbox" id="confirm-trigger" />
+    <div class="modal-overlay">
+        <div class="modal-box">
+            <div class="modal-glow"></div>
+            <div class="modal-icon">✦</div>
+            <h2>Appointment Confirmed</h2>
+            <p>Your appointment has been successfully scheduled. Our team will reach you within 30 minutes to confirm
+                the details.</p>
+            <div class="modal-id">MX-2026-4491</div>
+            <label for="confirm-trigger" class="modal-close">Done</label>
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">
+            <div class="logo-mark">✦</div>
+            <div class="logo-text">Medi<span>Lux</span></div>
+        </div>
+        <nav>
+            <a href="index.html" class="nav-active">Book Appointment</a>
+            <a href="doctor.html">Doctor Portal</a>
+            <a href="#">Services</a>
+            <a href="#">About</a>
+        </nav>
+        <a href="#book" class="header-cta">Book Now →</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-left">
+            <div class="hero-badge">✦ Premium Healthcare</div>
+            <h1>World-Class <br /><em>Medical Care</em><br />At Your Fingertips</h1>
+            <p>Experience luxury healthcare with India's finest specialists. Seamless booking, zero waiting, total
+                privacy.</p>
+            <div class="hero-actions">
+                <a href="#book" class="btn-primary">Schedule Appointment</a>
+                <a href="doctor.html" class="btn-outline">Doctor Portal ↗</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hstat"><span>200+</span><small>Expert Doctors</small></div>
+                <div class="hstat-div"></div>
+                <div class="hstat"><span>50K+</span><small>Happy Patients</small></div>
+                <div class="hstat-div"></div>
+                <div class="hstat"><span>99%</span><small>Satisfaction Rate</small></div>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-card">
+                <div class="hcard-top">
+                    <div class="hcard-avatar">👨‍⚕️</div>
+                    <div>
+                        <div class="hcard-name">Dr. Aryan Kapoor</div>
+                        <div class="hcard-role">Chief Cardiologist</div>
+                    </div>
+                    <div class="hcard-badge">Available</div>
+                </div>
+                <div class="hcard-slots">
+                    <div class="hslot active">10:00 AM</div>
+                    <div class="hslot">11:30 AM</div>
+                    <div class="hslot">2:00 PM</div>
+                    <div class="hslot">3:30 PM</div>
+                </div>
+                <div class="hcard-info">
+                    <span>⭐ 4.9 Rating</span>
+                    <span>🏥 Apollo Wing B</span>
+                    <span>📅 Mon–Sat</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main id="book">
+
+        <div class="step-track">
+            <div class="step-item done">
+                <div class="si-num">1</div><span>Specialty</span>
+            </div>
+            <div class="si-line"></div>
+            <div class="step-item done">
+                <div class="si-num">2</div><span>Doctor</span>
+            </div>
+            <div class="si-line"></div>
+            <div class="step-item done">
+                <div class="si-num">3</div><span>Schedule</span>
+            </div>
+            <div class="si-line"></div>
+            <div class="step-item">
+                <div class="si-num">4</div><span>Confirm</span>
+            </div>
+        </div>
+
+        <div class="booking-layout">
+            <div class="booking-left">
+
+                <div class="panel">
+                    <div class="panel-header">
+                        <div class="panel-num">01</div>
+                        <div>
+                            <div class="panel-title">Select Specialty</div>
+                            <div class="panel-sub">Choose your area of medical concern</div>
+                        </div>
+                    </div>
+                    <div class="spec-grid">
+                        <input class="sr" type="radio" name="spec" id="sp1" />
+                        <label class="sc" for="sp1">
+                            <div class="sc-icon" style="background:#3d1c6e22">🫀</div><span>Cardiology</span>
+                        </label>
+                        <input class="sr" type="radio" name="spec" id="sp2" />
+                        <label class="sc" for="sp2">
+                            <div class="sc-icon" style="background:#c8960022">🧠</div><span>Neurology</span>
+                        </label>
+                        <input class="sr" type="radio" name="spec" id="sp3" />
+                        <label class="sc" for="sp3">
+                            <div class="sc-icon" style="background:#0a3d6222">🦴</div><span>Orthopedics</span>
+                        </label>
+                        <input class="sr" type="radio" name="spec" id="sp4" />
+                        <label class="sc" for="sp4">
+                            <div class="sc-icon" style="background:#1a472a22">👁️</div><span>Ophthalmology</span>
+                        </label>
+                        <input class="sr" type="radio" name="spec" id="sp5" />
+                        <label class="sc" for="sp5">
+                            <div class="sc-icon" style="background:#6b1a1a22">👶</div><span>Pediatrics</span>
+                        </label>
+                        <input class="sr" type="radio" name="spec" id="sp6" />
+                        <label class="sc" for="sp6">
+                            <div class="sc-icon" style="background:#4a003622">🧬</div><span>Dermatology</span>
+                        </label>
+                        <input class="sr" type="radio" name="spec" id="sp7" />
+                        <label class="sc" for="sp7">
+                            <div class="sc-icon" style="background:#00264422">🦷</div><span>Dentistry</span>
+                        </label>
+                        <input class="sr" type="radio" name="spec" id="sp8" />
+                        <label class="sc" for="sp8">
+                            <div class="sc-icon" style="background:#2d4a0022">💊</div><span>General</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-header">
+                        <div class="panel-num">02</div>
+                        <div>
+                            <div class="panel-title">Choose Your Consultant</div>
+                            <div class="panel-sub">All consultants are fellowship-trained specialists</div>
+                        </div>
+                    </div>
+                    <div class="doc-grid">
+                        <input class="dr" type="radio" name="doc" id="dc1" />
+                        <label class="dc" for="dc1">
+                            <div class="dc-top">
+                                <div class="dc-av">👨‍⚕️</div>
+                                <div class="dc-badge">Available Today</div>
+                            </div>
+                            <div class="dc-name">Dr. Aryan Kapoor</div>
+                            <div class="dc-role">Senior Cardiologist</div>
+                            <div class="dc-meta"><span>⭐ 4.9</span><span>22 yrs</span><span>₹2,500</span></div>
+                        </label>
+                        <input class="dr" type="radio" name="doc" id="dc2" />
+                        <label class="dc" for="dc2">
+                            <div class="dc-top">
+                                <div class="dc-av">👩‍⚕️</div>
+                                <div class="dc-badge">Available Today</div>
+                            </div>
+                            <div class="dc-name">Dr. Meera Iyer</div>
+                            <div class="dc-role">Neurologist</div>
+                            <div class="dc-meta"><span>⭐ 4.8</span><span>17 yrs</span><span>₹2,200</span></div>
+                        </label>
+                        <input class="dr" type="radio" name="doc" id="dc3" />
+                        <label class="dc" for="dc3">
+                            <div class="dc-top">
+                                <div class="dc-av">👨‍⚕️</div>
+                                <div class="dc-badge busy">Busy — Tomorrow</div>
+                            </div>
+                            <div class="dc-name">Dr. Sameer Joshi</div>
+                            <div class="dc-role">Orthopedic Surgeon</div>
+                            <div class="dc-meta"><span>⭐ 4.7</span><span>14 yrs</span><span>₹1,800</span></div>
+                        </label>
+                        <input class="dr" type="radio" name="doc" id="dc4" />
+                        <label class="dc" for="dc4">
+                            <div class="dc-top">
+                                <div class="dc-av">👩‍⚕️</div>
+                                <div class="dc-badge">Available Today</div>
+                            </div>
+                            <div class="dc-name">Dr. Nisha Reddy</div>
+                            <div class="dc-role">Pediatrician</div>
+                            <div class="dc-meta"><span>⭐ 5.0</span><span>19 yrs</span><span>₹1,600</span></div>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-header">
+                        <div class="panel-num">03</div>
+                        <div>
+                            <div class="panel-title">Schedule Your Visit</div>
+                            <div class="panel-sub">Select your preferred date and time</div>
+                        </div>
+                    </div>
+                    <div class="fg2">
+                        <div class="fg"><label>Appointment Date</label><input type="date" min="2026-04-26" /></div>
+                        <div class="fg">
+                            <label>Visit Type</label>
+                            <select>
+                                <option value="">— Select —</option>
+                                <option>In-Clinic Consultation</option>
+                                <option>Video Consultation</option>
+                                <option>Home Visit</option>
+                                <option>Emergency</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="slots-label">Pick a Time Slot</div>
+                    <div class="slots">
+                        <input class="slr" type="radio" name="sl" id="sl1" /><label class="slb" for="sl1">9:00
+                            AM</label>
+                        <input class="slr" type="radio" name="sl" id="sl2" /><label class="slb" for="sl2">9:30
+                            AM</label>
+                        <input class="slr" type="radio" name="sl" id="sl3" disabled /><label class="slb" for="sl3">10:00
+                            AM</label>
+                        <input class="slr" type="radio" name="sl" id="sl4" /><label class="slb" for="sl4">10:30
+                            AM</label>
+                        <input class="slr" type="radio" name="sl" id="sl5" disabled /><label class="slb" for="sl5">11:00
+                            AM</label>
+                        <input class="slr" type="radio" name="sl" id="sl6" /><label class="slb" for="sl6">11:30
+                            AM</label>
+                        <input class="slr" type="radio" name="sl" id="sl7" /><label class="slb" for="sl7">2:00
+                            PM</label>
+                        <input class="slr" type="radio" name="sl" id="sl8" /><label class="slb" for="sl8">2:30
+                            PM</label>
+                        <input class="slr" type="radio" name="sl" id="sl9" disabled /><label class="slb" for="sl9">3:00
+                            PM</label>
+                        <input class="slr" type="radio" name="sl" id="sl10" /><label class="slb" for="sl10">3:30
+                            PM</label>
+                        <input class="slr" type="radio" name="sl" id="sl11" /><label class="slb" for="sl11">4:00
+                            PM</label>
+                        <input class="slr" type="radio" name="sl" id="sl12" /><label class="slb" for="sl12">4:30
+                            PM</label>
+                    </div>
+                    <p class="slot-note">◉ Dimmed slots are booked</p>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-header">
+                        <div class="panel-num">04</div>
+                        <div>
+                            <div class="panel-title">Patient Details</div>
+                            <div class="panel-sub">Please provide accurate information for your records</div>
+                        </div>
+                    </div>
+                    <div class="fg2">
+                        <div class="fg"><label>First Name</label><input type="text" placeholder="e.g. Rahul" /></div>
+                        <div class="fg"><label>Last Name</label><input type="text" placeholder="e.g. Mehta" /></div>
+                        <div class="fg"><label>Date of Birth</label><input type="date" /></div>
+                        <div class="fg">
+                            <label>Gender</label>
+                            <select>
+                                <option value="">— Select —</option>
+                                <option>Male</option>
+                                <option>Female</option>
+                                <option>Non-binary</option>
+                                <option>Prefer not to say</option>
+                            </select>
+                        </div>
+                        <div class="fg"><label>Mobile Number</label><input type="tel" placeholder="+91 98765 43210" />
+                        </div>
+                        <div class="fg"><label>Email Address</label><input type="email" placeholder="you@example.com" />
+                        </div>
+                        <div class="fg">
+                            <label>Blood Group</label>
+                            <select>
+                                <option value="">— Select —</option>
+                                <option>A+</option>
+                                <option>A−</option>
+                                <option>B+</option>
+                                <option>B−</option>
+                                <option>O+</option>
+                                <option>O−</option>
+                                <option>AB+</option>
+                                <option>AB−</option>
+                            </select>
+                        </div>
+                        <div class="fg"><label>Insurance / Mediclaim</label><input type="text"
+                                placeholder="e.g. Star Health" /></div>
+                        <div class="fg full">
+                            <label>Symptoms / Reason for Visit</label>
+                            <textarea placeholder="Describe your symptoms or reason for visit…"></textarea>
+                        </div>
+                    </div>
+                    <label for="confirm-trigger" class="confirm-btn">Confirm Appointment &nbsp;→</label>
+                </div>
+
+            </div>
+
+            <aside class="booking-right">
+                <div class="side-card">
+                    <div class="sc-title">✦ Why Choose MediLux?</div>
+                    <ul class="sc-list">
+                        <li><span class="sc-dot"></span>Fellowship-trained specialists only</li>
+                        <li><span class="sc-dot"></span>Private, confidential consultations</li>
+                        <li><span class="sc-dot"></span>Zero wait time guarantee</li>
+                        <li><span class="sc-dot"></span>Digital health records access</li>
+                        <li><span class="sc-dot"></span>Insurance claim assistance</li>
+                        <li><span class="sc-dot"></span>Post-consultation follow-up calls</li>
+                    </ul>
+                </div>
+                <div class="side-card">
+                    <div class="sc-title">🕐 Clinic Hours</div>
+                    <div class="hours-row"><span>Mon – Fri</span><span>8:00 AM – 9:00 PM</span></div>
+                    <div class="hours-row"><span>Saturday</span><span>9:00 AM – 6:00 PM</span></div>
+                    <div class="hours-row"><span>Sunday</span><span>Emergency Only</span></div>
+                    <div class="hours-em">🚨 Emergency: 24 × 7</div>
+                </div>
+                <div class="side-card">
+                    <div class="sc-title">📞 Reach Us</div>
+                    <div class="reach-item">
+                        <div class="ri-icon">📞</div>
+                        <div><small>Helpline</small>
+                            <div>+91-755-900-0001</div>
+                        </div>
+                    </div>
+                    <div class="reach-item">
+                        <div class="ri-icon">📧</div>
+                        <div><small>Email</small>
+                            <div>care@medilux.in</div>
+                        </div>
+                    </div>
+                    <div class="reach-item">
+                        <div class="ri-icon">📍</div>
+                        <div><small>Location</small>
+                            <div>Sapphire Tower, Indore MP</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="side-sos">
+                    <div class="sos-title">EMERGENCY</div>
+                    <a href="tel:108" class="sos-btn">📞 DIAL 108</a>
+                    <p>24/7 ambulance & emergency triage available</p>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-logo"><span class="logo-mark">✦</span> MediLux</div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+                <a href="#">Careers</a>
+                <a href="doctor.html">Doctor Login</a>
+            </div>
+            <div class="footer-copy">© 2026 MediLux Healthcare Pvt. Ltd. All rights reserved.</div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

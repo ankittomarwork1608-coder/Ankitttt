@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MediLux — Doctor Portal</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="doctor.css" />
+</head>
+
+<body class="doctor-body">
+
+    <header class="doc-header">
+        <div class="logo">
+            <div class="logo-mark">✦</div>
+            <div class="logo-text">Medi<span>Lux</span> <em
+                    style="font-family:Inter;font-style:normal;font-size:13px;color:#c89600;font-weight:500;">Doctor
+                    Portal</em></div>
+        </div>
+        <nav>
+            <a href="index.html">Patient Booking</a>
+            <a href="doctor.html" class="nav-active">My Dashboard</a>
+            <a href="#">Reports</a>
+            <a href="#">Settings</a>
+        </nav>
+        <div class="doc-hdr-right">
+            <div class="doc-notif">🔔<span class="notif-dot"></span></div>
+            <div class="doc-profile">
+                <div class="dp-avatar">👨‍⚕️</div>
+                <div>
+                    <div class="dp-name">Dr. Aryan Kapoor</div>
+                    <div class="dp-role">Cardiologist</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="dash-wrap">
+
+        <aside class="dash-sidebar">
+            <div class="ds-section">
+                <div class="ds-label">Menu</div>
+                <a href="#" class="ds-link active">📊 &nbsp;Dashboard</a>
+                <a href="#" class="ds-link">📅 &nbsp;Appointments</a>
+                <a href="#" class="ds-link">👥 &nbsp;My Patients</a>
+                <a href="#" class="ds-link">📋 &nbsp;Prescriptions</a>
+                <a href="#" class="ds-link">📈 &nbsp;Analytics</a>
+            </div>
+            <div class="ds-section">
+                <div class="ds-label">Account</div>
+                <a href="#" class="ds-link">⚙️ &nbsp;Settings</a>
+                <a href="#" class="ds-link">🔒 &nbsp;Privacy</a>
+                <a href="index.html" class="ds-link">🚪 &nbsp;Logout</a>
+            </div>
+        </aside>
+
+        <main class="dash-main">
+
+            <div class="welcome-bar">
+                <div>
+                    <div class="wb-greet">Good Morning, Dr. Kapoor ✦</div>
+                    <div class="wb-date">Sunday, 26 April 2026 · Apollo Wing B, Indore</div>
+                </div>
+                <div class="wb-actions">
+                    <button class="wb-btn-out">Export Report</button>
+                    <button class="wb-btn-pri">+ Add Patient</button>
+                </div>
+            </div>
+
+            <div class="stat-row">
+                <div class="stat-card">
+                    <div class="stc-icon" style="background:#c8960015;color:#c89600">📅</div>
+                    <div class="stc-val">12</div>
+                    <div class="stc-lbl">Today's Appointments</div>
+                    <div class="stc-change up">↑ 3 more than yesterday</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stc-icon" style="background:#3d1c6e15;color:#7c3aed">👥</div>
+                    <div class="stc-val">284</div>
+                    <div class="stc-lbl">Total Patients</div>
+                    <div class="stc-change up">↑ 8 new this week</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stc-icon" style="background:#14532d15;color:#16a34a">✅</div>
+                    <div class="stc-val">9</div>
+                    <div class="stc-lbl">Completed Today</div>
+                    <div class="stc-change up">↑ On track</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stc-icon" style="background:#7f1d1d15;color:#dc2626">⏳</div>
+                    <div class="stc-val">3</div>
+                    <div class="stc-lbl">Pending / Upcoming</div>
+                    <div class="stc-change">Next at 4:00 PM</div>
+                </div>
+            </div>
+
+            <div class="dash-cols">
+
+                <div class="dash-panel big">
+                    <div class="dp-head">
+                        <div class="dp-title">Today's Patient Appointments</div>
+                        <div class="dp-tabs">
+                            <span class="dpt active">All (12)</span>
+                            <span class="dpt">Pending (3)</span>
+                            <span class="dpt">Done (9)</span>
+                        </div>
+                    </div>
+
+                    <div class="apt-table">
+                        <div class="apt-thead">
+                            <span>Time</span><span>Patient</span><span>Concern</span>
+                            <span>Type</span><span>Status</span><span>Action</span>
+                        </div>
+
+                        <div class="apt-row done-row">
+                            <div class="apt-time">9:00 AM</div>
+                            <div class="apt-patient">
+                                <div class="apt-av">👤</div>
+                                <div>
+                                    <div class="apt-name">Ramesh Gupta</div>
+                                    <div class="apt-age">Male, 52 yrs · A+</div>
+                                </div>
+                            </div>
+                            <div class="apt-concern">Chest pain, shortness of breath</div>
+                            <div class="apt-type"><span class="type-badge clinic">In-Clinic</span></div>
+                            <div class="apt-status"><span class="st done">Completed</span></div>
+                            <div class="apt-action"><button class="ab view">View</button></div>
+                        </div>
+
+                        <div class="apt-row done-row">
+                            <div class="apt-time">9:30 AM</div>
+                            <div class="apt-patient">
+                                <div class="apt-av">👤</div>
+                                <div>
+                                    <div class="apt-name">Sunita Sharma</div>
+                                    <div class="apt-age">Female, 44 yrs · B+</div>
+                                </div>
+                            </div>
+                            <div class="apt-concern">Hypertension follow-up</div>
+                            <div class="apt-type"><span class="type-badge video">Video</span></div>
+                            <div class="apt-status"><span class="st done">Completed</span></div>
+                            <div class="apt-action"><button class="ab view">View</button></div>
+                        </div>
+
+                        <div class="apt-row done-row">
+                            <div class="apt-time">10:30 AM</div>
+                            <div class="apt-patient">
+                                <div class="apt-av">👤</div>
+                                <div>
+                                    <div class="apt-name">Ajay Verma</div>
+                                    <div class="apt-age">Male, 38 yrs · O+</div>
+                                </div>
+                            </div>
+                            <div class="apt-concern">ECG review & medication check</div>
+                            <div class="apt-type"><span class="type-badge clinic">In-Clinic</span></div>
+                            <div class="apt-status"><span class="st done">Completed</span></div>
+                            <div class="apt-action"><button class="ab view">View</button></div>
+                        </div>
+
+                        <div class="apt-row done-row">
+                            <div class="apt-time">11:30 AM</div>
+                            <div class="apt-patient">
+                                <div class="apt-av">👤</div>
+                                <div>
+                                    <div class="apt-name">Priya Nair</div>
+                                    <div class="apt-age">Female, 29 yrs · AB−</div>
+                                </div>
+                            </div>
+                            <div class="apt-concern">Palpitations & anxiety</div>
+                            <div class="apt-type"><span class="type-badge video">Video</span></div>
+                            <div class="apt-status"><span class="st done">Completed</span></div>
+                            <div class="apt-action"><button class="ab view">View</button></div>
+                        </div>
+
+                        <div class="apt-row done-row">
+                            <div class="apt-time">12:00 PM</div>
+                            <div class="apt-patient">
+                                <div class="apt-av">👤</div>
+                                <div>
+                                    <div class="apt-name">Mahesh Tiwari</div>
+                                    <div class="apt-age">Male, 61 yrs · O−</div>
+                                </div>
+                            </div>
+                            <div class="apt-concern">Post-angioplasty review</div>
+                            <div class="apt-type"><span class="type-badge clinic">In-Clinic</span></div>
+                            <div class="apt-status"><span class="st done">Completed</span></div>
+                            <div class="apt-action"><button class="ab view">View</button></div>
+                        </div>
+
+                        <div class="apt-row done-row">
+                            <div class="apt-time">12:30 PM</div>
+                            <div class="apt-patient">
+                                <div class="apt-av">👤</div>
+                                <div>
+                                    <div class="apt-name">Kavita Singh</div>
+                                    <div class="apt-age">Female, 47 yrs · B−</div>
+                                </div>
+                            </div>
+                            <div class="apt-concern">Diabetic cardiac assessment</div>
+                            <div class="apt-type"><span class="type-badge home">Home Visit</span></div>
+                            <div class="apt-status"><span class="st done">Completed</span></div>
+                            <div class="apt-action"><button class="ab view">View</button></div>
+                        </div>
+
+                        <div class="apt-row done-row">
+                            <div class="apt-time">2:00 PM</div>
+                            <div class="apt-patient">
+                                <div class="apt-av">👤</div>
+                                <div>
+                                    <div class="apt-name">Deepak Rao</div>
+                                    <div class="apt-age">Male, 55 yrs · A−</div>
+                                </div>
+                            </div>
+                            <div class="apt-concern">Cholesterol & BP management</div>
+                            <div class="apt-type"><span class="type-badge clinic">In-Clinic</span></div>
+                            <div class="apt-status"><span class="st done">Completed</span></div>
+                            <div class="apt-action"><button class="ab view">View</button></div>
+                        </div>
+
+                        <div class="apt-row done-row">
+                            <div class="apt-time">2:30 PM</div>
+                            <div class="apt-patient">
+                                <div class="apt-av">👤</div>
+                                <div>
+                                    <div class="apt-name">Anita Joshi</div>
+                                    <div class="apt-age">Female, 36 yrs · O+</div>
+                                </div>
+                            </div>
+                            <div class="apt-concern">Cardiac stress test results</div>
+                            <div class="apt-type"><span class="type-badge video">Video</span></div>
+                            <div class="apt-status"><span class="st done">Completed</span></div>
+                            <div class="apt-action"><button class="ab view">View</button></div>
+                        </div>
+
+                        <div class="apt-row done-row">
+                            <div class="apt-time">3:30 PM</div>
+                            <div class="apt-patient">
+                                <div class="apt-av">👤</div>
+                                <div>
+                                    <div class="apt-name">Sanjay Kulkarni</div>
+                                    <div class="apt-age">Male, 49 yrs · B+</div>
+                                </div>
+                            </div>
+                            <div class="apt-concern">Heart murmur evaluation</div>
+                            <div class="apt-type"><span class="type-badge clinic">In-Clinic</span></div>
+                            <div class="apt-status"><span class="st done">Completed</span></div>
+                            <div class="apt-action"><button class="ab view">View</button></div>
+                        </div>
+
+                        <div class="apt-row upcoming-row">
+                            <div class="apt-time now-tag">4:00 PM<div class="next-tag">NEXT</div>
+                            </div>
+                            <div class="apt-patient">
+                                <div class="apt-av">👤</div>
+                                <div>
+                                    <div class="apt-name">Rohit Agarwal</div>
+                                    <div class="apt-age">Male, 42 yrs · AB+</div>
+                                </div>
+                            </div>
+                            <div class="apt-concern">New patient — chest tightness</div>
+                            <div class="apt-type"><span class="type-badge clinic">In-Clinic</span></div>
+                            <div class="apt-status"><span class="st pending">Upcoming</span></div>
+                            <div class="apt-action"><button class="ab start">Start</button><button
+                                    class="ab cancel">Cancel</button></div>
+                        </div>
+
+                        <div class="apt-row upcoming-row">
+                            <div class="apt-time">4:30 PM</div>
+                            <div class="apt-patient">
+                                <div class="apt-av">👤</div>
+                                <div>
+                                    <div class="apt-name">Geeta Mishra</div>
+                                    <div class="apt-age">Female, 58 yrs · A+</div>
+                                </div>
+                            </div>
+                            <div class="apt-concern">Post-bypass medication review</div>
+                            <div class="apt-type"><span class="type-badge video">Video</span></div>
+                            <div class="apt-status"><span class="st pending">Upcoming</span></div>
+                            <div class="apt-action"><button class="ab start">Start</button><button
+                                    class="ab cancel">Cancel</button></div>
+                        </div>
+
+                        <div class="apt-row upcoming-row">
+                            <div class="apt-time">5:00 PM</div>
+                            <div class="apt-patient">
+                                <div class="apt-av">👤</div>
+                                <div>
+                                    <div class="apt-name">Vikram Pandey</div>
+                                    <div class="apt-age">Male, 33 yrs · O+</div>
+                                </div>
+                            </div>
+                            <div class="apt-concern">Athletic cardiac screening</div>
+                            <div class="apt-type"><span class="type-badge clinic">In-Clinic</span></div>
+                            <div class="apt-status"><span class="st pending">Upcoming</span></div>
+                            <div class="apt-action"><button class="ab start">Start</button><button
+                                    class="ab cancel">Cancel</button></div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="dash-right-col">
+
+                    <div class="dash-panel">
+                        <div class="doc-profile-card">
+                            <div class="dpc-av">👨‍⚕️</div>
+                            <div class="dpc-name">Dr. Aryan Kapoor</div>
+                            <div class="dpc-role">Senior Cardiologist — MBBS, MD, DM</div>
+                            <div class="dpc-stats">
+                                <div><span>22</span><small>Years Exp.</small></div>
+                                <div><span>4.9★</span><small>Rating</small></div>
+                                <div><span>284</span><small>Patients</small></div>
+                            </div>
+                            <div class="dpc-avail"><span class="avail-dot"></span> Available Now</div>
+                        </div>
+                    </div>
+
+                    <div class="dash-panel">
+                        <div class="dp-title" style="margin-bottom:16px">📅 Today's Timeline</div>
+                        <div class="timeline">
+                            <div class="tl-item tl-done">
+                                <div class="tl-dot"></div>
+                                <div>
+                                    <div class="tl-time">9:00 AM</div>
+                                    <div class="tl-name">Ramesh Gupta</div>
+                                </div>
+                            </div>
+                            <div class="tl-item tl-done">
+                                <div class="tl-dot"></div>
+                                <div>
+                                    <div class="tl-time">9:30 AM</div>
+                                    <div class="tl-name">Sunita Sharma</div>
+                                </div>
+                            </div>
+                            <div class="tl-item tl-done">
+                                <div class="tl-dot"></div>
+                                <div>
+                                    <div class="tl-time">10:30 AM</div>
+                                    <div class="tl-name">Ajay Verma</div>
+                                </div>
+                            </div>
+                            <div class="tl-item tl-done">
+                                <div class="tl-dot"></div>
+                                <div>
+                                    <div class="tl-time">11:30 AM</div>
+                                    <div class="tl-name">Priya Nair</div>
+                                </div>
+                            </div>
+                            <div class="tl-item tl-done">
+                                <div class="tl-dot"></div>
+                                <div>
+                                    <div class="tl-time">12:00 PM</div>
+                                    <div class="tl-name">Mahesh Tiwari</div>
+                                </div>
+                            </div>
+                            <div class="tl-item tl-done">
+                                <div class="tl-dot"></div>
+                                <div>
+                                    <div class="tl-time">12:30 PM</div>
+                                    <div class="tl-name">Kavita Singh</div>
+                                </div>
+                            </div>
+                            <div class="tl-item tl-done">
+                                <div class="tl-dot"></div>
+                                <div>
+                                    <div class="tl-time">2:00 PM</div>
+                                    <div class="tl-name">Deepak Rao</div>
+                                </div>
+                            </div>
+                            <div class="tl-item tl-done">
+                                <div class="tl-dot"></div>
+                                <div>
+                                    <div class="tl-time">2:30 PM</div>
+                                    <div class="tl-name">Anita Joshi</div>
+                                </div>
+                            </div>
+                            <div class="tl-item tl-done">
+                                <div class="tl-dot"></div>
+                                <div>
+                                    <div class="tl-time">3:30 PM</div>
+                                    <div class="tl-name">Sanjay Kulkarni</div>
+                                </div>
+                            </div>
+                            <div class="tl-item tl-next">
+                                <div class="tl-dot pulse"></div>
+                                <div>
+                                    <div class="tl-time">4:00 PM ← Now</div>
+                                    <div class="tl-name">Rohit Agarwal</div>
+                                </div>
+                            </div>
+                            <div class="tl-item">
+                                <div class="tl-dot tl-empty"></div>
+                                <div>
+                                    <div class="tl-time">4:30 PM</div>
+                                    <div class="tl-name">Geeta Mishra</div>
+                                </div>
+                            </div>
+                            <div class="tl-item">
+                                <div class="tl-dot tl-empty"></div>
+                                <div>
+                                    <div class="tl-time">5:00 PM</div>
+                                    <div class="tl-name">Vikram Pandey</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dash-panel">
+                        <div class="dp-title" style="margin-bottom:12px">📝 Quick Notes</div>
+                        <textarea
+                            class="quick-note">Next patient: Rohit Agarwal — new chest tightness complaint. Run ECG + troponin panel.</textarea>
+                        <button class="save-note-btn">Save Note</button>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-logo"><span class="logo-mark">✦</span> MediLux</div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+                <a href="index.html">Patient Booking</a>
+            </div>
+            <div class="footer-copy">© 2026 MediLux Healthcare Pvt. Ltd. — Doctor Portal v2.1</div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
